@@ -1,0 +1,35 @@
+{
+  "name": "architect-flow",
+  "version": "1.0.0",
+  "description": "ArchitectFlow - Visual System Architecture Designer & Traffic Simulator",
+  "main": "server/server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "server": "node server/server.js",
+    "client": "npm run --prefix client dev",
+    "build": "npm run --prefix client build",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": [
+    "system-design",
+    "resilience",
+    "rate-limiting",
+    "circuit-breaker",
+    "full-stack",
+    "react",
+    "express"
+  ],
+  "author": "Full-Stack Engineer Portfolio",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.7"
+  }
+}
